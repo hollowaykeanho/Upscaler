@@ -199,7 +199,14 @@ _check_os() {
 }
 
 _check_arch() {
-        program="${program}-amd64"
+        case "$(uname -m)" in
+        x86_64)
+                program="${program}-amd64"
+            ;;
+        aarch64)
+                program="${program}-arm64"
+            ;;
+        esac
 
 
         return 0
