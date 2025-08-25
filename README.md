@@ -364,6 +364,13 @@ repository. These data serves few purposes:
 | `master`     | `4947 seconds`    |
 
 
+#### BredOS-ARM64; CIX P1 CD8180; 32GB RAM; 12GB VRAM; NVIDIA RTX 3060
+
+| Version      | Sample 1 (Video)  |
+|:-------------|:------------------|
+| `master`     | `5380 seconds`    |
+
+
 ## Commands Help
 In case you can't access to the help details found from the `--help` command,
 here's a copy from the UNIX side:
